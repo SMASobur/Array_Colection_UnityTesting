@@ -1,14 +1,16 @@
 package se.lexicon;
 
-public class FindMax {
-    int[] num ={5, 2, 8, 0,569, 9, 3,58,8,98};
+public class FindMaxAndMin {
+    int[] num ={5, 2, 8, 569, 9, 3,58,8,98};
 
     public void run(){
-        maxNumber();
-        minNumber();
+        maxNumber(num);
+        minNumber(num);
     }
 
-    private void maxNumber(){
+    public static int maxNumber(int[] num){
+        if (num.length == 0) throw new IllegalArgumentException("Array is empty");
+
         int max = num[0];
 
         for (int i=1; i<num.length; i++){
@@ -16,10 +18,14 @@ public class FindMax {
                 max=num[i];
             }
         }
-        System.out.println("Max valu is: "+max);
+        System.out.println("Max value is: "+max);
+        return max;
     }
 
-    private void minNumber(){
+    public static int minNumber(int[] num){
+
+        if (num.length == 0) throw new IllegalArgumentException("Array is empty");
+
         int min =num[0];
 
         for (int i =1; i<num.length;i++){
@@ -28,5 +34,6 @@ public class FindMax {
             }
         }
         System.out.println("Min value is: "+min);
+        return min;
     }
 }

@@ -5,6 +5,7 @@ public class Main {
 
     static void main() {
         findMaxAndMin.run();
+
     }
 
 }
